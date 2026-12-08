@@ -395,6 +395,42 @@ def listing_message(listing: dict) -> dict:
     }
 
 
+NTFY_LIMIT = 3900  # ntfy.sh turns longer messages into attachments
+
+
+def listing_line(listing: dict) -> str:
+    price = f"£{listing['price']:,}" if listing.get("price") else "£?"
+    title = re.sub(r"\s*[-/|]\s*(?:£[\d,]+ pcm.*|Gumtree|from Citylets.*)$", "", listing.get("title") or "New listing")
+    title = re.sub(r"\s+", " ", title).strip()[:80]
+    avail = f" · from {listing['available']}" if listing.get("available") else ""
+    return f"{price} pcm · {title}{avail}\n{listing['url']}"
+
+
+def digest_message(alerts: list[dict], notes: list[str] | None = None, heading: str | None = None) -> dict:
+    """One notification holding every new property (cheapest first) and any notes."""
+    alerts = sorted(alerts, key=lambda a: a.get("price") or 99999)
+    blocks, used, shown = [], 0, 0
+    tail_notes = "\n\n".join(notes or [])
+    room = NTFY_LIMIT - len(tail_notes) - 80
+    for a in alerts:
+        line = listing_line(a)
+        if used + len(line) + 2 > room:
+            break
+        blocks.append(line)
+        used += len(line) + 2
+        shown += 1
+    if shown < len(alerts):
+        blocks.append(f"…and {len(alerts) - shown} more. Run the Trial run in GitHub to see them all.")
+    if tail_notes:
+        blocks.append(tail_notes)
+    n = len(alerts)
+    title = heading or (f"{n} new rental{'s' if n != 1 else ''} found" if n else "Rental alerts")
+    msg = {"title": title, "message": "\n\n".join(blocks) or "No new properties.", "tags": ["house"]}
+    if n == 1:
+        msg["click"] = alerts[0]["url"]
+    return msg
+
+
 # ---------------------------------------------------------------- state
 
 def load_state(path: str) -> dict:
@@ -488,48 +524,37 @@ def run(now: dt.datetime | None = None, fetcher=fetch, poster=post_ntfy, sleep=t
             item["checked"] = False
         alerts.append(item)
 
-    for item in alerts[:MAX_ALERTS_PER_RUN]:
-        poster(listing_message(item))
-    if len(alerts) > MAX_ALERTS_PER_RUN:
-        rest = alerts[MAX_ALERTS_PER_RUN:]
-        poster({"title": f"Rental alerts: {len(rest)} more new listings",
-                "tags": ["house"],
-                "message": "\n".join(f"{i['site']}: {i['url']}" for i in rest[:20])})
+    # Everything from this run goes into one notification.
+    notes: list[str] = []
 
-    # Site health: tell the user once if a site keeps failing, and when it recovers.
-    for site in set(per_site_ok) | set(per_site_fail):
+    # Site health: mention once if a site keeps failing, and when it recovers.
+    for site in sorted(set(per_site_ok) | set(per_site_fail)):
         h = health.setdefault(site, {"fails": 0, "warned": False})
         if per_site_ok.get(site):
             if h.get("warned"):
-                poster({"title": f"Rental alerts: {site} is working again", "tags": ["white_check_mark"],
-                        "message": f"{site} searches are being checked again."})
+                notes.append(f"✅ {site} is working again.")
             h.update(fails=0, warned=False, last_ok=today)
         else:
             h["fails"] = h.get("fails", 0) + 1
             if h["fails"] >= FAIL_ALERT_AFTER and not h.get("warned"):
                 h["warned"] = True
-                poster({"title": f"Rental alerts: can't check {site}", "tags": ["warning"],
-                        "message": (f"{site} has blocked or failed the last {h['fails']} checks, so new lets "
-                                    f"there could be missed. Set up {site}'s own email alerts as a backup, "
-                                    "or see the README for how to fix or turn it off.")})
+                notes.append(f"⚠️ {site} has failed the last {h['fails']} checks, so new lets there could be "
+                             f"missed. Set up {site}'s own email alerts as a backup.")
 
     if per_site_ok and not state.get("setup_announced"):
         state["setup_announced"] = today
-        total = len(seen)
-        ok = ", ".join(sorted(per_site_ok)) or "none"
-        bad = ", ".join(sorted(per_site_fail)) or "none"
-        poster({"title": "Rental alerts are set up", "tags": ["house"],
-                "message": (f"Now watching {', '.join(towns)} up to £{max_rent} pcm.\n"
-                            f"{total} adverts already listed were noted; you'll be told about new ones.\n"
-                            f"Sites working: {ok}\nSites failing: {bad}")})
+        notes.append(f"Rental alerts are set up. Watching {', '.join(towns)} up to £{max_rent} pcm. "
+                     f"{len(seen)} adverts already listed were noted; you'll be told about new ones.\n"
+                     f"Sites working: {', '.join(sorted(per_site_ok)) or 'none'}. "
+                     f"Failing: {', '.join(sorted(per_site_fail)) or 'none'}.")
     elif os.environ.get("SEND_SUMMARY") == "1":
         week_ago = (now.date() - dt.timedelta(days=7)).isoformat()
         week_new = sum(1 for v in seen.values() if v.get("first", "") > week_ago)
-        poster({"title": "Rental alerts: weekly check-in", "tags": ["calendar"],
-                "message": (f"Still watching {', '.join(towns)} up to £{max_rent} pcm.\n"
-                            f"New adverts seen this week (any price): {week_new}\n"
-                            f"Sites working: {', '.join(sorted(per_site_ok)) or 'none'}\n"
-                            f"Sites failing today: {', '.join(sorted(per_site_fail)) or 'none'}")})
+        notes.append(f"Weekly check-in: still watching up to £{max_rent} pcm. {week_new} new adverts seen "
+                     f"this week (any price). Sites failing today: {', '.join(sorted(per_site_fail)) or 'none'}.")
+
+    if alerts or notes:
+        poster(digest_message(alerts, notes))
 
     cutoff = (now.date() - dt.timedelta(days=SEEN_KEEP_DAYS)).isoformat()
     for lid in [k for k, v in seen.items() if v.get("last", "") < cutoff]:
@@ -609,15 +634,8 @@ def trial(fetcher=fetch, sleep=time.sleep, out_path: str = "trial_report.md", po
         lines += ["", "## Adverts that couldn't be opened", ""]
         lines += [f"- {i['site']}: {i['url']} ({e})" for i, e in unopened[:40]]
     if os.environ.get("TRIAL_NOTIFY") == "1":
-        poster({"title": "Rental alerts: trial run", "tags": ["test_tube"],
-                "message": f"Trial run found {len(rows)} matching properties. Sending them now as normal alerts."})
-        for r in rows[:MAX_ALERTS_PER_RUN]:
-            poster(listing_message({**r, "checked": True}))
-        if len(rows) > MAX_ALERTS_PER_RUN:
-            rest = rows[MAX_ALERTS_PER_RUN:]
-            poster({"title": f"Rental alerts: {len(rest)} more matching properties", "tags": ["house"],
-                    "message": "\n".join(f"£{r['price'] or '?'} {r['site']}: {r['url']}" for r in rest[:20])})
-        lines += ["", f"Notifications sent: {min(len(rows), MAX_ALERTS_PER_RUN) + 1 + (len(rows) > MAX_ALERTS_PER_RUN)}"]
+        poster(digest_message(rows, heading=f"Trial run: {len(rows)} matching rentals"))
+        lines += ["", "Notifications sent: 1"]
     with open(out_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print("\n".join(lines))

@@ -24,9 +24,10 @@ sites worked. After that, you're only told about new adverts.
 **Sites that block it:** Zoopla and OpenRent block automated checks (tested
 December 2026), so they're off by default. Set up Zoopla's own email alerts
 for those towns as a backup; OpenRent adverts also appear on Rightmove. If
-another site starts blocking it, and fails 3 days running, you get one notification telling you,
+another site starts blocking it, and fails 3 days running, a note is added to that day's notification,
 and another when it starts working again. As a backup, set up that site's own
-email alerts. Every Monday you also get a short "still watching" check-in.
+email alerts. Every Monday the notification includes a short "still watching" check-in, so you
+get a message that day even if nothing new turned up.
 
 ## Setup (about 5 minutes)
 

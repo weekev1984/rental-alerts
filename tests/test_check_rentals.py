@@ -90,6 +90,17 @@ class ParsingTests(unittest.TestCase):
         self.assertFalse(cr.excluded({"title": "Mcgrigor Road, Rosyth, KY11 2 bed flat"}, "https://x/1", ex))
         self.assertFalse(cr.excluded({"title": "Flat, Leith, EH5"}, "https://x/1", ex))
 
+    def test_digest_is_one_message_under_limit(self):
+        alerts = [{"price": 500 + i, "title": f"{i} bed flat to rent in Rosyth - £{500+i} pcm", "available": "now",
+                   "url": f"https://www.rightmove.co.uk/properties/{90000000 + i}", "site": "rightmove"} for i in range(60)]
+        msg = cr.digest_message(alerts, ["Weekly check-in"])
+        self.assertEqual(msg["title"], "60 new rentals found")
+        self.assertLess(len(msg["message"]), 4096)
+        self.assertTrue(msg["message"].startswith("£500 pcm · 0 bed flat to rent in Rosyth"))
+        self.assertIn("more", msg["message"])
+        self.assertTrue(msg["message"].endswith("Weekly check-in"))
+        self.assertNotIn("click", msg)
+
     def test_edinburgh_urls(self):
         urls = [s["url"] for s in cr.build_searches(["Edinburgh", "Livingston"], ["citylets", "spareroom"], 800, {}, None)]
         self.assertIn("https://www.citylets.co.uk/flats-rent-edinburgh/", urls)
@@ -128,7 +139,8 @@ class RunTests(unittest.TestCase):
     def test_first_run_seeds_then_alerts_only_new_affordable_local(self):
         self.pages = {"/to-rent/property/": '<a href="/to-rent/details/1111111">a</a>'}
         self.go(1)
-        self.assertEqual([m["title"] for m in self.sent], ["Rental alerts are set up"])
+        self.assertEqual(len(self.sent), 1)
+        self.assertIn("Rental alerts are set up", self.sent[0]["message"])
 
         self.sent.clear()
         self.pages = {
@@ -141,6 +153,7 @@ class RunTests(unittest.TestCase):
         self.go(2)
         self.assertEqual(len(self.sent), 1)
         msg = self.sent[0]
+        self.assertEqual(msg["title"], "1 new rental found")
         self.assertEqual(msg["click"], "https://www.zoopla.co.uk/to-rent/details/2222222")
         self.assertIn("£795 pcm", msg["message"])
         self.assertIn("06/07/2026", msg["message"])
@@ -153,12 +166,13 @@ class RunTests(unittest.TestCase):
         self.pages = {"/to-rent/property/": RuntimeError("HTTP 403")}
         for day in (1, 2, 3, 4):
             self.go(day)
-        warnings = [m for m in self.sent if "can't check" in m["title"]]
+        warnings = [m for m in self.sent if "has failed" in m["message"]]
         self.assertEqual(len(warnings), 1)
         self.pages = {"/to-rent/property/": '<a href="/to-rent/details/1111111">a</a>'}
         self.sent.clear()
         self.go(5)
-        self.assertTrue(any("working again" in m["title"] for m in self.sent))
+        self.assertEqual(len(self.sent), 1)  # setup note + recovery note, one message
+        self.assertIn("working again", self.sent[0]["message"])
         with open(os.environ["STATE_FILE"]) as f:
             state = json.load(f)
         self.assertEqual(state["health"]["zoopla"]["fails"], 0)
