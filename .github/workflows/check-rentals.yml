@@ -1,0 +1,66 @@
+name: Check rentals
+
+# Runs every morning at about 07:20 UK time (GitHub may start it a few minutes
+# late). You can also run it by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+    inputs:
+      send_test:
+        description: "Also send a test notification to your phone"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write            # to save state.json back to the repo
+
+concurrency:
+  group: check-rentals
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python -m unittest discover -s tests
+
+      # Optional helper that looks like a real Chrome browser to the sites,
+      # which gets past some bot checks. The checker still works without it.
+      - name: Install browser-like fetcher
+        continue-on-error: true
+        run: pip install --quiet curl_cffi
+
+      - name: Check for new rentals
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || vars.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          MAX_RENT: ${{ vars.MAX_RENT || '800' }}
+          TOWNS: ${{ vars.TOWNS }}
+          AREA_POSTCODES: ${{ vars.AREA_POSTCODES }}
+          WHOLE_ONLY: ${{ vars.WHOLE_ONLY }}
+          SITES: ${{ vars.SITES }}
+          SEND_TEST: ${{ inputs.send_test && '1' || '' }}
+        run: |
+          # Weekly "still watching" check-in on Mondays.
+          if [ "$(date -u +%u)" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; then export SEND_SUMMARY=1; fi
+          python check_rentals.py
+
+      - name: Save seen listings
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git commit -m "Update seen listings"
+            git push
+          fi

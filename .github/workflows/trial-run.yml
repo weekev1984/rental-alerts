@@ -1,0 +1,40 @@
+name: Trial run
+
+# Checks every site and writes trial_report.md (sites reached, and every
+# matching advert with its link). Sends no notifications and doesn't touch
+# state.json. Run it by hand from the Actions tab.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser-like fetcher
+        continue-on-error: true
+        run: pip install --quiet curl_cffi
+      - name: Trial run
+        env:
+          TRIAL: "1"
+          MAX_RENT: ${{ vars.MAX_RENT || '800' }}
+          TOWNS: ${{ vars.TOWNS }}
+          AREA_POSTCODES: ${{ vars.AREA_POSTCODES }}
+          WHOLE_ONLY: ${{ vars.WHOLE_ONLY }}
+          SITES: ${{ vars.SITES }}
+        run: python check_rentals.py
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trial_report.md
+          git commit -m "Trial run report" || true
+          git push

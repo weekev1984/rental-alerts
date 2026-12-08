@@ -1,0 +1,11 @@
+# Extra search pages to watch, one web address per line.
+#
+# Use this for sites the checker doesn't search by itself (S1homes, Lettingweb,
+# a local letting agent's website) or to replace a built-in search that stops
+# working. On your phone or computer, do the search on the site with your
+# filters (town, max £800 pcm), copy the address from the browser, and paste it
+# on its own line below. Lines starting with # are ignored.
+#
+# Examples (remove the # to use):
+# https://www.s1homes.com/...
+# https://www.lettingweb.com/...
