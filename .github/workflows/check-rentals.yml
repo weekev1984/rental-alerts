@@ -64,6 +64,5 @@ jobs:
             git add state.json
             git commit -m "Update seen listings"
             git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" || true
-            git pull --rebase --autostash -q origin "${GITHUB_REF_NAME}" || true
           git push
           fi
