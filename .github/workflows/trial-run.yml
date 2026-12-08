@@ -1,10 +1,15 @@
 name: Trial run
 
 # Checks every site and writes trial_report.md (sites reached, and every
-# matching advert with its link). Sends no notifications and doesn't touch
-# state.json. Run it by hand from the Actions tab.
+# matching advert with its link). Sends notifications only if you tick the box, and
+# doesn't touch state.json. Run it by hand from the Actions tab.
 on:
   workflow_dispatch:
+    inputs:
+      notify:
+        description: "Also send the matching properties to your phone"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,6 +29,9 @@ jobs:
       - name: Trial run
         env:
           TRIAL: "1"
+          TRIAL_NOTIFY: ${{ inputs.notify && '1' || '' }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || vars.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           MAX_RENT: ${{ vars.MAX_RENT || '800' }}
           TOWNS: ${{ vars.TOWNS }}
           AREA_POSTCODES: ${{ vars.AREA_POSTCODES }}

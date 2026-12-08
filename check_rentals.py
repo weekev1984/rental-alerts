@@ -541,7 +541,7 @@ def run(now: dt.datetime | None = None, fetcher=fetch, poster=post_ntfy, sleep=t
     return 0
 
 
-def trial(fetcher=fetch, sleep=time.sleep, out_path: str = "trial_report.md") -> int:
+def trial(fetcher=fetch, sleep=time.sleep, out_path: str = "trial_report.md", poster=post_ntfy) -> int:
     """Check every site and open every advert, then write a report.
 
     Sends nothing to ntfy and leaves state.json alone. Used to prove which
@@ -608,6 +608,16 @@ def trial(fetcher=fetch, sleep=time.sleep, out_path: str = "trial_report.md") ->
     if unopened:
         lines += ["", "## Adverts that couldn't be opened", ""]
         lines += [f"- {i['site']}: {i['url']} ({e})" for i, e in unopened[:40]]
+    if os.environ.get("TRIAL_NOTIFY") == "1":
+        poster({"title": "Rental alerts: trial run", "tags": ["test_tube"],
+                "message": f"Trial run found {len(rows)} matching properties. Sending them now as normal alerts."})
+        for r in rows[:MAX_ALERTS_PER_RUN]:
+            poster(listing_message({**r, "checked": True}))
+        if len(rows) > MAX_ALERTS_PER_RUN:
+            rest = rows[MAX_ALERTS_PER_RUN:]
+            poster({"title": f"Rental alerts: {len(rest)} more matching properties", "tags": ["house"],
+                    "message": "\n".join(f"£{r['price'] or '?'} {r['site']}: {r['url']}" for r in rest[:20])})
+        lines += ["", f"Notifications sent: {min(len(rows), MAX_ALERTS_PER_RUN) + 1 + (len(rows) > MAX_ALERTS_PER_RUN)}"]
     with open(out_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print("\n".join(lines))
