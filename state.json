@@ -26,7 +26,7 @@
       "warned": false
     }
   },
-  "last_run": "2026-12-08T19:42+00:00",
+  "last_run": "2026-12-08T21:26+00:00",
   "rightmove_locations": {
     "Dalgety Bay": "REGION^7873",
     "Dalkeith": "REGION^401",
@@ -626,6 +626,13 @@
       "last": "2026-12-08",
       "url": "https://www.gumtree.com/p/property-to-rent/fantastic-2-bedroom-1st-floor-flat-in-brunstane-available-december/1805823278"
     },
+    "gumtree:1805847412": {
+      "first": "2026-12-08",
+      "last": "2026-12-08",
+      "price": 1450,
+      "title": "Three-Bedroom Ground-Floor Flat in Ferry Road | in Crewe Toll, Edinburgh | Gumtree",
+      "url": "https://www.gumtree.com/p/property-to-rent/three-bedroom-ground-floor-flat-in-ferry-road/1805847412"
+    },
     "lettingweb:0ddwbd": {
       "first": "2026-12-08",
       "last": "2026-12-08",
@@ -645,6 +652,20 @@
       "first": "2026-12-08",
       "last": "2026-12-08",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/hilton-stockethill/ab16/502s5u"
+    },
+    "lettingweb:5cdbii": {
+      "first": "2026-12-08",
+      "last": "2026-12-08",
+      "price": 3500,
+      "title": "Property to rent in Morningside Road, Edinburgh, EH10 - Lettingweb",
+      "url": "https://www.lettingweb.com/property-view/edinburgh/meadows-morningside/eh10/5cdbii"
+    },
+    "lettingweb:5m2ldh": {
+      "first": "2026-12-08",
+      "last": "2026-12-08",
+      "price": 1795,
+      "title": "Property to rent in Crown Road North, Glasgow, G12 - Lettingweb",
+      "url": "https://www.lettingweb.com/property-view/glasgow-city/hillhead/g12/5m2ldh"
     },
     "lettingweb:8k41s3": {
       "first": "2026-12-08",
@@ -701,6 +722,13 @@
       "last": "2026-12-08",
       "url": "https://www.lettingweb.com/property-view/fife/the-lochs/ky4/hvp3jw"
     },
+    "lettingweb:k0fp76": {
+      "first": "2026-12-08",
+      "last": "2026-12-08",
+      "price": 1490,
+      "title": "Property to rent in Barony Street, Edinburgh, EH3 - Lettingweb",
+      "url": "https://www.lettingweb.com/property-view/edinburgh/city-centre-edinburgh/eh3/k0fp76"
+    },
     "lettingweb:k388ll": {
       "first": "2026-12-08",
       "last": "2026-12-08",
@@ -750,6 +778,13 @@
       "first": "2026-12-08",
       "last": "2026-12-08",
       "url": "https://www.lettingweb.com/property-view/dundee-city/coldside/dd3/xnuwiu"
+    },
+    "lettingweb:zbsni0": {
+      "first": "2026-12-08",
+      "last": "2026-12-08",
+      "price": 1350,
+      "title": "Property to rent in Thistle Street, Dunfermline, KY12 - Lettingweb",
+      "url": "https://www.lettingweb.com/property-view/fife/dunfermline-north/ky12/zbsni0"
     },
     "onthemarket:10609384": {
       "first": "2026-12-08",
