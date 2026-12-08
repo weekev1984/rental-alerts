@@ -321,7 +321,7 @@ def is_home(title: str) -> bool:
 SHARED_RE = re.compile(
     r"\b(rooms?|flat ?share|house ?share|flatmates?|housemates?|lodger|lodging|live[- ]in landlord|"
     r"shared (?:flat|house|accommodation|kitchen|bathroom)|hmo|bedsit|bed[- ]?space|sublet|sub-let|"
-    r"to share|spaces? available|(?:double|single|en-?suite) bedroom (?:available|for rent|to let))\b", re.I)
+    r"to share|spaces? available|private halls?|student halls?|halls of residence|purpose[- ]built student|pbsa|(?:double|single|en-?suite) bedroom (?:available|for rent|to let))\b", re.I)
 
 
 def is_whole_property(info: dict, url: str) -> bool:
