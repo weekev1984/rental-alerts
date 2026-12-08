@@ -13,8 +13,9 @@ new advert. Tap the notification to open the advert.
    Lettingweb and Gumtree, and notes every advert listed there.
 3. Any advert it hasn't seen before is opened to check the rent, the town
    and the "available from" date. Ads over budget, let agreed, outside the
-   area, or for a room in a shared flat are skipped. You get one notification per new advert, showing the
-   rent and availability date.
+   area, or for a room in a shared flat are skipped. You get **one
+   notification a day** listing every new advert (cheapest first) with its
+   rent, availability date and link. Days with nothing new send nothing.
 4. Seen adverts are remembered in `state.json`, so you're only told once.
 
 **First run:** adverts that are already listed are noted without
