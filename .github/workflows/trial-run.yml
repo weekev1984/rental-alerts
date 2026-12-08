@@ -28,6 +28,7 @@ jobs:
           TOWNS: ${{ vars.TOWNS }}
           AREA_POSTCODES: ${{ vars.AREA_POSTCODES }}
           WHOLE_ONLY: ${{ vars.WHOLE_ONLY }}
+          EXCLUDE_AREAS: ${{ vars.EXCLUDE_AREAS }}
           SITES: ${{ vars.SITES }}
         run: python check_rentals.py
       - name: Save report

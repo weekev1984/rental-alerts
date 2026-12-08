@@ -49,6 +49,7 @@ Under **Settings → Secrets and variables → Actions → Variables** (all opti
 | `MAX_RENT` | `800` | Highest monthly rent to alert on |
 | `TOWNS` | Edinburgh, Inverkeithing, Rosyth, North & South Queensferry, Dalgety Bay, Dunfermline, Kirkliston, Livingston, Linlithgow, Musselburgh, Dalkeith | Towns to search |
 | `AREA_POSTCODES` | `EH,KY11,KY12,KY3` | Adverts whose title has one of these postcodes also count as in the area |
+| `EXCLUDE_AREAS` | `Bo'ness,Boness,EH51,Burntisland` | Towns or postcode districts to leave out |
 | `WHOLE_ONLY` | `1` | Set to `0` to include rooms in shared flats |
 | `SITES` | rightmove, onthemarket, citylets, lettingweb, gumtree | Sites to check; `spareroom` can be added, `zoopla` and `openrent` are currently blocked |
 

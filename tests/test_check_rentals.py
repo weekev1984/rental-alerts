@@ -83,6 +83,13 @@ class ParsingTests(unittest.TestCase):
         kirkcaldy = cr.parse_listing("<title>Flat to rent in Octavia Street, Kirkcaldy, KY2</title>")
         self.assertFalse(cr.mentions_town(kirkcaldy, "https://x/1", ["Rosyth"], ["EH", "KY11", "KY12", "KY3"]))
 
+    def test_excluded_areas(self):
+        ex = cr.DEFAULT_EXCLUDE.split(",")
+        for t in ["Links Road, Bo'ness EH51 1 bed flat", "Sylvan Grove, Bo`Ness, EH51 1 bed flat", "Kirkgate, Burntisland, KY3 1 bed flat"]:
+            self.assertTrue(cr.excluded({"title": t}, "https://x/1", ex), t)
+        self.assertFalse(cr.excluded({"title": "Mcgrigor Road, Rosyth, KY11 2 bed flat"}, "https://x/1", ex))
+        self.assertFalse(cr.excluded({"title": "Flat, Leith, EH5"}, "https://x/1", ex))
+
     def test_edinburgh_urls(self):
         urls = [s["url"] for s in cr.build_searches(["Edinburgh", "Livingston"], ["citylets", "spareroom"], 800, {}, None)]
         self.assertIn("https://www.citylets.co.uk/flats-rent-edinburgh/", urls)

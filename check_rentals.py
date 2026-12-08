@@ -16,6 +16,8 @@ gets past some sites' bot checks). Configure with environment variables:
                   nearby commuter towns, see DEFAULT_TOWNS)
   AREA_POSTCODES  postcode areas/districts that also count as in the area
                   (default "EH,KY11,KY12,KY3")
+  EXCLUDE_AREAS   towns or postcode districts to leave out
+                  (default "Bo'ness,Boness,EH51,Burntisland")
   WHOLE_ONLY      "1" (default) skips rooms in shared flats and lodgings
   SITES           comma-separated sites to check (default: all of
                   rightmove,onthemarket,citylets,lettingweb,spareroom,gumtree)
@@ -48,6 +50,8 @@ DEFAULT_TOWNS = ("Edinburgh,Inverkeithing,Rosyth,North Queensferry,South Queensf
 # above or one of these postcode areas/districts (EH = Edinburgh and the Lothians,
 # KY11/KY12 = Dunfermline, Rosyth, Inverkeithing, Dalgety Bay; KY3 = Aberdour, Burntisland).
 DEFAULT_POSTCODES = "EH,KY11,KY12,KY3"
+# Places to leave out even though their postcode is in the area above.
+DEFAULT_EXCLUDE = "Bo'ness,Boness,EH51,Burntisland"
 ALL_SITES = ["rightmove", "onthemarket", "citylets", "lettingweb", "gumtree"]
 # Zoopla and OpenRent block automated checks (tested Dec 2026), so they're off by
 # default. OpenRent adverts are also listed on Rightmove. SpareRoom is off too:
@@ -329,6 +333,19 @@ def is_whole_property(info: dict, url: str) -> bool:
     return True
 
 
+def _norm_place(text: str) -> str:
+    return re.sub(r"['`\u2019]", "", text.lower()).replace("-", " ").replace("_", " ")
+
+
+def excluded(info: dict, url: str, exclude: list[str]) -> bool:
+    hay = _norm_place((info.get("title") or "") + " " + url)
+    for place in exclude:
+        p = _norm_place(place.strip())
+        if p and re.search(rf"\b{re.escape(p)}\b", hay):
+            return True
+    return False
+
+
 def mentions_town(info: dict, url: str, towns: list[str], postcodes: list[str] | None = None) -> bool:
     title = info.get("title", "")
     hay = (title + " " + url).lower().replace("-", " ").replace("_", " ")
@@ -404,6 +421,7 @@ def run(now: dt.datetime | None = None, fetcher=fetch, poster=post_ntfy, sleep=t
     towns = [t.strip() for t in (os.environ.get("TOWNS") or DEFAULT_TOWNS).split(",") if t.strip()]
     postcodes = [p.strip() for p in (os.environ.get("AREA_POSTCODES") or DEFAULT_POSTCODES).split(",") if p.strip()]
     whole_only = (os.environ.get("WHOLE_ONLY") or "1") != "0"
+    exclude = [x for x in (os.environ.get("EXCLUDE_AREAS") or DEFAULT_EXCLUDE).split(",") if x.strip()]
     sites = [s.strip().lower() for s in (os.environ.get("SITES") or ",".join(ALL_SITES)).split(",") if s.strip()]
 
     state = load_state(state_path)
@@ -460,6 +478,8 @@ def run(now: dt.datetime | None = None, fetcher=fetch, poster=post_ntfy, sleep=t
             if whole_only and not is_whole_property(info, item["url"]):
                 continue
             if info["price"] and info["price"] > max_rent:
+                continue
+            if excluded(info, item["url"], exclude):
                 continue
             if item["town"] is not None and not mentions_town(info, item["url"], towns, postcodes):
                 continue  # the site's search spilled into a neighbouring town
@@ -531,6 +551,7 @@ def trial(fetcher=fetch, sleep=time.sleep, out_path: str = "trial_report.md") ->
     towns = [t.strip() for t in (os.environ.get("TOWNS") or DEFAULT_TOWNS).split(",") if t.strip()]
     postcodes = [p.strip() for p in (os.environ.get("AREA_POSTCODES") or DEFAULT_POSTCODES).split(",") if p.strip()]
     whole_only = (os.environ.get("WHOLE_ONLY") or "1") != "0"
+    exclude = [x for x in (os.environ.get("EXCLUDE_AREAS") or DEFAULT_EXCLUDE).split(",") if x.strip()]
     sites = [s.strip().lower() for s in (os.environ.get("SITES") or ",".join(ALL_SITES)).split(",") if s.strip()]
     searches = build_searches(towns, sites, max_rent, {}, fetcher)
     searches += extra_searches(os.environ.get("EXTRA_SEARCHES", "extra_searches.txt"))
@@ -564,6 +585,8 @@ def trial(fetcher=fetch, sleep=time.sleep, out_path: str = "trial_report.md") ->
             skipped["over budget"] += 1
         elif whole_only and not is_whole_property(info, item["url"]):
             skipped["room or shared"] = skipped.get("room or shared", 0) + 1
+        elif excluded(info, item["url"], exclude):
+            skipped["excluded area"] = skipped.get("excluded area", 0) + 1
         elif item["town"] and not mentions_town(info, item["url"], towns, postcodes):
             skipped["other town"] += 1
         else:
