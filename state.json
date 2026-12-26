@@ -2,31 +2,31 @@
   "health": {
     "citylets": {
       "fails": 0,
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "warned": false
     },
     "gumtree": {
       "fails": 0,
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "warned": false
     },
     "lettingweb": {
       "fails": 0,
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "warned": false
     },
     "onthemarket": {
       "fails": 0,
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "warned": false
     },
     "rightmove": {
       "fails": 0,
-      "last_ok": "2026-12-25",
+      "last_ok": "2026-12-26",
       "warned": false
     }
   },
-  "last_run": "2026-12-25T14:52+00:00",
+  "last_run": "2026-12-26T14:16+00:00",
   "rightmove_locations": {
     "Dalgety Bay": "REGION^7873",
     "Dalkeith": "REGION^401",
@@ -130,12 +130,12 @@
     },
     "citylets:323425": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/livingston-taylor-green-eh54-323425"
     },
     "citylets:382369": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-new-street-eh21-382369"
     },
     "citylets:425681": {
@@ -145,12 +145,12 @@
     },
     "citylets:431440": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/dunfermline-fieldfare-view-ky11-431440"
     },
     "citylets:432721": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-new-street-eh21-432721"
     },
     "citylets:438211": {
@@ -179,28 +179,28 @@
     },
     "citylets:464690": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 925,
       "title": "Property to rent in Livingston, EH54, Queens Crescent properties from Citylets - 464690",
       "url": "https://www.citylets.co.uk/property-rent/livingston-queens-crescent-eh54-464690"
     },
     "citylets:476659": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "Property to rent in Dunfermline, KY12, Colliston Road properties from Citylets - 476659",
       "url": "https://www.citylets.co.uk/property-rent/dunfermline-colliston-road-ky12-476659"
     },
     "citylets:478268": {
       "first": "2026-12-17",
-      "last": "2026-12-23",
+      "last": "2026-12-26",
       "price": 925,
       "title": "Property to rent in Dalry, EH11, Murieston Road properties from Citylets - 478268",
       "url": "https://www.citylets.co.uk/property-rent/dalry-murieston-road-eh11-478268"
     },
     "citylets:478626": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 925,
       "title": "Property to rent in Dalry, EH11, Murieston Road properties from Citylets - 478626",
       "url": "https://www.citylets.co.uk/property-rent/dalry-murieston-road-eh11-478626"
@@ -229,7 +229,7 @@
     },
     "citylets:517042": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 795,
       "title": "Property to rent in Kirkliston, EH29, Station Road properties from Citylets - 517042",
       "url": "https://www.citylets.co.uk/property-rent/kirkliston-station-road-eh29-517042"
@@ -241,24 +241,24 @@
     },
     "citylets:522736": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/livingston-bankton-park-east-eh54-522736"
     },
     "citylets:526924": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 895,
       "title": "Property to rent in Polwarth, EH11, Bryson Road properties from Citylets - 526924",
       "url": "https://www.citylets.co.uk/property-rent/polwarth-bryson-road-eh11-526924"
     },
     "citylets:529411": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/livingston-park-place-eh54-529411"
     },
     "citylets:530842": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1150,
       "title": "Property to rent in Livingston, EH54, Eagles View properties from Citylets - 530842",
       "url": "https://www.citylets.co.uk/property-rent/livingston-eagles-view-eh54-530842"
@@ -275,7 +275,7 @@
     },
     "citylets:543232": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 895,
       "title": "Property to rent in Musselburgh, EH21, Market Street properties from Citylets - 543232",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-market-street-eh21-543232"
@@ -289,14 +289,14 @@
     },
     "citylets:547827": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1300,
       "title": "Property to rent in Colinton Mains, EH13, Colinton Mains Crescent properties from Citylets - 547827",
       "url": "https://www.citylets.co.uk/property-rent/colinton-mains-colinton-mains-crescent-eh13-547827"
     },
     "citylets:548712": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-dalrymple-loan-eh21-548712"
     },
     "citylets:549127": {
@@ -308,7 +308,7 @@
     },
     "citylets:551281": {
       "first": "2026-12-22",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1400,
       "title": "Property to rent in Kingsknowe, EH14, Redhall Grove properties from Citylets - 551281",
       "url": "https://www.citylets.co.uk/property-rent/kingsknowe-redhall-grove-eh14-551281"
@@ -320,21 +320,21 @@
     },
     "citylets:554057": {
       "first": "2026-12-15",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 945,
       "title": "Property to rent in Gorgie, EH11, Wardlaw Place properties from Citylets - 554057",
       "url": "https://www.citylets.co.uk/property-rent/gorgie-wardlaw-place-eh11-554057"
     },
     "citylets:556660": {
       "first": "2026-12-19",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 965,
       "title": "Property to rent in Musselburgh, EH21, Lochend Road North properties from Citylets - 556660",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-lochend-road-north-eh21-556660"
     },
     "citylets:559434": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/livingston-kaims-crescent-eh54-559434"
     },
     "citylets:560659": {
@@ -351,7 +351,7 @@
     },
     "citylets:562578": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/linlithgow-dawson-court-eh49-562578"
     },
     "citylets:563028": {
@@ -373,7 +373,7 @@
     },
     "citylets:571916": {
       "first": "2026-12-19",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 850,
       "title": "Property to rent in Dalry, EH11, Springwell Place properties from Citylets - 571916",
       "url": "https://www.citylets.co.uk/property-rent/dalry-springwell-place-eh11-571916"
@@ -392,12 +392,12 @@
     },
     "citylets:580116": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/meadowbank-buccleuch-street-eh8-580116"
     },
     "citylets:580531": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/east-craigs-almond-green-eh12-580531"
     },
     "citylets:582517": {
@@ -412,7 +412,7 @@
     },
     "citylets:584371": {
       "first": "2026-12-22",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1450,
       "title": "Property to rent in Little France, EH16, Lucy Colquhoun Cruik properties from Citylets - 584371",
       "url": "https://www.citylets.co.uk/property-rent/little-france-lucy-colquhoun-cruik-eh16-584371"
@@ -424,7 +424,7 @@
     },
     "citylets:586246": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/livingston-waverley-crescent-eh54-586246"
     },
     "citylets:587077": {
@@ -434,7 +434,7 @@
     },
     "citylets:589177": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/dalkeith-spalding-crescent-eh22-589177"
     },
     "citylets:589462": {
@@ -444,7 +444,7 @@
     },
     "citylets:589802": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/livingston-clement-rise-eh54-589802"
     },
     "citylets:589822": {
@@ -456,7 +456,7 @@
     },
     "citylets:589841": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1340,
       "title": "Property to rent in Liberton, EH16, Robert Burns Drive properties from Citylets - 589841",
       "url": "https://www.citylets.co.uk/property-rent/liberton-robert-burns-drive-eh16-589841"
@@ -483,14 +483,14 @@
     },
     "citylets:590206": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 200,
       "title": "Property to rent in Warriston, EH6, Garage Dalmeny Road properties from Citylets - 590206",
       "url": "https://www.citylets.co.uk/property-rent/warriston-garage--dalmeny-road-eh6-590206"
     },
     "citylets:590230": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/kirkliston-maude-close-eh29-590230"
     },
     "citylets:590239": {
@@ -507,7 +507,7 @@
     },
     "citylets:590398": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-eskview-terrace-eh21-590398"
     },
     "citylets:590508": {
@@ -517,14 +517,14 @@
     },
     "citylets:590510": {
       "first": "2026-12-15",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 195,
       "title": "Property to rent in Roseburn, EH12, Roseburn House properties from Citylets - 590510",
       "url": "https://www.citylets.co.uk/property-rent/roseburn-roseburn-house-eh12-590510"
     },
     "citylets:590534": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-king-street-eh21-590534"
     },
     "citylets:590535": {
@@ -534,7 +534,7 @@
     },
     "citylets:590536": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/dunfermline-reid-street-ky12-590536"
     },
     "citylets:590619": {
@@ -544,17 +544,17 @@
     },
     "citylets:590625": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/carrick-knowe-carrick-knowe-road-eh12-590625"
     },
     "citylets:590651": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-parsonage-eh21-590651"
     },
     "citylets:590654": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/mountcastle-mountcastle-drive-north-eh8-590654"
     },
     "citylets:590667": {
@@ -564,33 +564,33 @@
     },
     "citylets:590687": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.citylets.co.uk/property-rent/kirkliston-mackinnon-crescent-eh29-590687"
     },
     "citylets:590714": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1295,
       "title": "Property to rent in Currie, EH14, Forth View Road properties from Citylets - 590714",
       "url": "https://www.citylets.co.uk/property-rent/currie-forth-view-road-eh14-590714"
     },
     "citylets:590724": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1200,
       "title": "Property to rent in Livingston, EH54, Cloverbank properties from Citylets - 590724",
       "url": "https://www.citylets.co.uk/property-rent/livingston-cloverbank-eh54-590724"
     },
     "citylets:590725": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1050,
       "title": "Property to rent in Livingston, EH54, Kaims Crescent properties from Citylets - 590725",
       "url": "https://www.citylets.co.uk/property-rent/livingston-kaims-crescent-eh54-590725"
     },
     "citylets:590789": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 875,
       "title": "Property to rent in Livingston, EH54, Haymarket Crescent properties from Citylets - 590789",
       "url": "https://www.citylets.co.uk/property-rent/livingston-haymarket-crescent-eh54-590789"
@@ -611,42 +611,42 @@
     },
     "citylets:590835": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1100,
       "title": "Property to rent in Dalkeith, EH22, Lothian Road properties from Citylets - 590835",
       "url": "https://www.citylets.co.uk/property-rent/dalkeith-lothian-road-eh22-590835"
     },
     "citylets:590847": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 925,
       "title": "Property to rent in Livingston, EH54, Waverley Crescent properties from Citylets - 590847",
       "url": "https://www.citylets.co.uk/property-rent/livingston-waverley-crescent-eh54-590847"
     },
     "citylets:590849": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1150,
       "title": "Property to rent in Livingston, EH54, Ogilvie Way properties from Citylets - 590849",
       "url": "https://www.citylets.co.uk/property-rent/livingston-ogilvie-way-eh54-590849"
     },
     "citylets:590945": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "Property to rent in Musselburgh, EH21, Millhill Wynd properties from Citylets - 590945",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-millhill-wynd-eh21-590945"
     },
     "citylets:590999": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "Property to rent in Musselburgh, EH21, King Street properties from Citylets - 590999",
       "url": "https://www.citylets.co.uk/property-rent/musselburgh-king-street-eh21-590999"
     },
     "gumtree:1137448776": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/1-bedroom-flat-in-mcneill-street-fountainbridge-edinburgh-eh11-1jn/1137448776"
     },
     "gumtree:1151791052": {
@@ -670,24 +670,31 @@
     },
     "gumtree:1321568924": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1080,
       "title": "NO DEPOSIT Newington, 1 bedroomed quietly located flat only a few minutes from the Meadows | in Meadows, Edinburgh | Gum",
       "url": "https://www.gumtree.com/p/property-to-rent/no-deposit-newington-1-bedroomed-quietly-located-flat-only-a-few-minutes-from-the-meadows/1321568924"
     },
+    "gumtree:1343282995": {
+      "first": "2026-12-26",
+      "last": "2026-12-26",
+      "price": 1950,
+      "title": "3 bedroom flat for rent | in Polwarth, Edinburgh | Gumtree",
+      "url": "https://www.gumtree.com/p/property-to-rent/3-bedroom-flat-for-rent-/1343282995"
+    },
     "gumtree:1346452760": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bedroom-flat-in-waterfront-gait-granton-edinburgh-eh5-1ep/1346452760"
     },
     "gumtree:1401176569": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/attractive-2-bedroom-unfurnished-1st-floor-flat-in-fettes-available-december/1401176569"
     },
     "gumtree:1412626154": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/1-bedroom-flat-in-buccleuch-street-meadows-edinburgh-eh8-9jr/1412626154"
     },
     "gumtree:1417992963": {
@@ -781,7 +788,7 @@
     },
     "gumtree:1486911626": {
       "first": "2026-12-21",
-      "last": "2026-12-23",
+      "last": "2026-12-26",
       "price": 1150,
       "title": "Flat for rent central Edinburgh old town | in Royal Mile, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/flat-for-rent-central-edinburgh-old-town/1486911626"
@@ -807,14 +814,14 @@
     },
     "gumtree:1489878003": {
       "first": "2026-12-09",
-      "last": "2026-12-24",
+      "last": "2026-12-26",
       "price": 950,
       "title": "1 bedroom flat in Polwarth Terrace, Polwarth, Edinburgh, EH11 1NW | in Craiglockhart, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/1-bedroom-flat-in-polwarth-terrace-polwarth-edinburgh-eh11-1nw/1489878003"
     },
     "gumtree:1500071196": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/tasteful-2-bedroom-upper-villa-in-inverleith-available-december/1500071196"
     },
     "gumtree:1502038654": {
@@ -826,7 +833,7 @@
     },
     "gumtree:1503002434": {
       "first": "2026-12-16",
-      "last": "2026-12-20",
+      "last": "2026-12-26",
       "price": 1025,
       "title": "Superb, 1 bedroom, ground floor flat in Polwarth \u2013 available January | in Polwarth, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/superb-1-bedroom-ground-floor-flat-in-polwarth-available-january/1503002434"
@@ -852,7 +859,7 @@
     },
     "gumtree:1506996550": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bedroom-house-in-almond-green-east-craigs-edinburgh-eh12-8ua/1506996550"
     },
     "gumtree:1507636823": {
@@ -864,14 +871,14 @@
     },
     "gumtree:1508281920": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 995,
       "title": "Well-presented and attractive, ground floor, 1 bedroom flat in Balgreen \u2013 available NOW | in Balgreen, Edinburgh | Gumtr",
       "url": "https://www.gumtree.com/p/property-to-rent/well-presented-and-attractive-ground-floor-1-bedroom-flat-in-balgreen-available-now/1508281920"
     },
     "gumtree:1511443895": {
       "first": "2026-12-15",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1300,
       "title": "Two Bedroom Flat available eh4 4qs | in Balgreen, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/two-bedroom-flat-available-eh4-4qs/1511443895"
@@ -1019,7 +1026,7 @@
     },
     "gumtree:1803919406": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/fully-furnished-1-double-bedroom-available-in-a-shared-2-bed-flat/1803919406"
     },
     "gumtree:1804141585": {
@@ -1058,7 +1065,7 @@
     },
     "gumtree:1804540325": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/flat-to-rent-/1804540325"
     },
     "gumtree:1804543980": {
@@ -1131,19 +1138,19 @@
     },
     "gumtree:1804891349": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/large-spacious-one-bedroom-flat-furnished-/1804891349"
     },
     "gumtree:1804896750": {
       "first": "2026-12-11",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1195,
       "title": "Bright, 2-bedroom flat located on Murieston Place \u2013 available NOW | in Dalry, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/bright-2-bedroom-flat-located-on-murieston-place-available-now/1804896750"
     },
     "gumtree:1804921904": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/spacious-2-bedroom-3rd-floor-flat-near-wester-hailes-available-immediately/1804921904"
     },
     "gumtree:1804982356": {
@@ -1153,7 +1160,7 @@
     },
     "gumtree:1805062722": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bedroom-flat-in-tollcross-edinburgh/1805062722"
     },
     "gumtree:1805065261": {
@@ -1165,7 +1172,7 @@
     },
     "gumtree:1805069974": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 999,
       "title": "Studio Flat in the Heart of Edinburgh | Close to Royal Mile & University | in Meadows, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/studio-flat-in-the-heart-of-edinburgh-close-to-royal-mile-university/1805069974"
@@ -1193,7 +1200,7 @@
     },
     "gumtree:1805286219": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/3bhk-move-in-immediately-/1805286219"
     },
     "gumtree:1805307434": {
@@ -1234,7 +1241,7 @@
     },
     "gumtree:1805399238": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/big-size-double-room-to-rent-/1805399238"
     },
     "gumtree:1805469690": {
@@ -1244,7 +1251,7 @@
     },
     "gumtree:1805512171": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bedroom-flat-in-sinclair-place-gorgie-edinburgh-eh11-1ah/1805512171"
     },
     "gumtree:1805513603": {
@@ -1496,7 +1503,7 @@
     },
     "gumtree:1805935391": {
       "first": "2026-12-11",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1400,
       "title": "2 bedroom flat in Clark Place, Trinity, Edinburgh, EH5 3BQ | in Trinity, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bedroom-flat-in-clark-place-trinity-edinburgh-eh5-3bq/1805935391"
@@ -1517,7 +1524,7 @@
     },
     "gumtree:1805944361": {
       "first": "2026-12-11",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1250,
       "title": "Two bedroom apartment - Leith Walk | in Leith, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/two-bedroom-apartment-leith-walk-/1805944361"
@@ -1573,7 +1580,7 @@
     },
     "gumtree:1805968026": {
       "first": "2026-12-12",
-      "last": "2026-12-20",
+      "last": "2026-12-26",
       "price": 1095,
       "title": "Attractive, 1 bedroom, 1st floor flat near the Meadows - available January! | in Meadows, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/attractive-1-bedroom-1st-floor-flat-near-the-meadows-available-january-/1805968026"
@@ -1657,7 +1664,7 @@
     },
     "gumtree:1806055278": {
       "first": "2026-12-13",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1395,
       "title": "\"Bright 2-Bed Flat in Haymarket - City Centre | in Haymarket, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/-bright-2-bed-flat-in-haymarket-city-centre-/1806055278"
@@ -1748,7 +1755,7 @@
     },
     "gumtree:1806139443": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1980,
       "title": "Rental Bungalow 4 Bedroom Central Cowdenbeath Fully Furnished | in Cowdenbeath, Fife | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/rental-bungalow-4-bedroom-central-cowdenbeath-fully-furnished-/1806139443"
@@ -1762,14 +1769,14 @@
     },
     "gumtree:1806141927": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1225,
       "title": "Stylish, 2 bedroom, 2 bathroom, 2nd floor flat at the Gyle \u2013 available January | in Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/stylish-2-bedroom-2-bathroom-2nd-floor-flat-at-the-gyle-available-january/1806141927"
     },
     "gumtree:1806143843": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1600,
       "title": "Newly Decorated 3 Bed Ground Floor Flat - WIFI Included | in Crewe Toll, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/newly-decorated-3-bed-ground-floor-flat-wifi-included-/1806143843"
@@ -1804,7 +1811,7 @@
     },
     "gumtree:1806157273": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1650,
       "title": "Three Bed Stockbridge Flat with Parking | in Edinburgh City Centre, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/three-bed-stockbridge-flat-with-parking-/1806157273"
@@ -1832,21 +1839,21 @@
     },
     "gumtree:1806162381": {
       "first": "2026-12-17",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "1 BHK fully furnished flat for Short let | in Sighthill, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/1-bhk-fully-furnished-flat-for-short-let/1806162381"
     },
     "gumtree:1806180180": {
       "first": "2026-12-17",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1650,
       "title": "TERMS: Completely refurbished, 3 bedroom, HMO pending flat near Napier University \u2013 available NOW | in Sighthill, Edinbu",
       "url": "https://www.gumtree.com/p/property-to-rent/terms-completely-refurbished-3-bedroom-hmo-pending-flat-near-napier-university-available-now/1806180180"
     },
     "gumtree:1806180246": {
       "first": "2026-12-17",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1500,
       "title": "Room near Edinburgh in Inverkeithing Rosyth | in Rosyth, Fife | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/room-near-edinburgh-in-inverkeithing-rosyth/1806180246"
@@ -1888,7 +1895,7 @@
     },
     "gumtree:1806223943": {
       "first": "2026-12-19",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1095,
       "title": "Old Town Location \u2013 Furnished 1-Bedroom Flat Near the Royal Mile | in Royal Mile, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/old-town-location-furnished-1-bedroom-flat-near-the-royal-mile/1806223943"
@@ -1902,7 +1909,7 @@
     },
     "gumtree:1806240012": {
       "first": "2026-12-19",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 800,
       "title": "Land to rent eh28 | in Newbridge, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/land-to-rent-eh28-/1806240012"
@@ -1930,7 +1937,7 @@
     },
     "gumtree:1806279200": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "Central property - High Riggs | in Grassmarket, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/central-property-high-riggs/1806279200"
@@ -1965,14 +1972,14 @@
     },
     "gumtree:1806293409": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1050,
       "title": "2+1 mid terrace house for rent | in Linlithgow, West Lothian | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/2-1-mid-terrace-house-for-rent-/1806293409"
     },
     "gumtree:1806294532": {
       "first": "2026-12-21",
-      "last": "2026-12-23",
+      "last": "2026-12-26",
       "price": 995,
       "title": "Delightful one bedroom flat for rent | in Leith, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/delightful-one-bedroom-flat-for-rent-/1806294532"
@@ -1993,7 +2000,7 @@
     },
     "gumtree:1806297280": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 850,
       "title": "Property to let for 6 months | in Dunfermline, Fife | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/property-to-let-for-6-months-/1806297280"
@@ -2021,7 +2028,7 @@
     },
     "gumtree:1806314714": {
       "first": "2026-12-22",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1500,
       "title": "Lovely Two Bed Maindoor Flat | in Sighthill, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/lovely-two-bed-maindoor-flat/1806314714"
@@ -2056,63 +2063,70 @@
     },
     "gumtree:1806324469": {
       "first": "2026-12-22",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1250,
       "title": "2 bed upper villa for rent (unfurnished) - Stenhouse Terrace, Edinburgh | in Stenhouse, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bed-upper-villa-for-rent-unfurnished-stenhouse-terrace-edinburgh/1806324469"
     },
     "gumtree:1806334631": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1500,
       "title": "2 bedroom main door flat | in Stenhouse, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/2-bedroom-main-door-flat-/1806334631"
     },
     "gumtree:1806346079": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 890,
       "title": "Large 3 Bedroom Flat Dunfermline Central KY12 9DP | in Dunfermline, Fife | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/large-3-bedroom-flat-dunfermline-central-ky12-9dp/1806346079"
     },
     "gumtree:1806347834": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1100,
       "title": "Fully furnished one bedroom flat in Leith | in Leith, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/fully-furnished-one-bedroom-flat-in-leith/1806347834"
     },
     "gumtree:1806362206": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 347,
       "title": "Short term | in Sighthill, Edinburgh | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/short-term/1806362206"
     },
     "gumtree:1806363284": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1350,
       "title": "3 bedroom flat to rent | in Dunfermline, Fife | Gumtree",
       "url": "https://www.gumtree.com/p/property-to-rent/3-bedroom-flat-to-rent/1806363284"
     },
     "gumtree:1806371840": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1075,
       "title": "Sunny 1 Bedroom flat - First floor very quiet - Rear facing - Fully furnished - Broughton Road | in Edinburgh City Centr",
       "url": "https://www.gumtree.com/p/property-to-rent/sunny-1-bedroom-flat-first-floor-very-quiet-rear-facing-fully-furnished-broughton-road/1806371840"
     },
     "gumtree:1806373825": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 2125,
       "title": "Thistle Street 2 bedroom flat - newly painted & refurbished - new furnishings - Rare find!! | in New Town, Edinburgh | G",
       "url": "https://www.gumtree.com/p/property-to-rent/thistle-street-2-bedroom-flat-newly-painted-refurbished-new-furnishings-rare-find-/1806373825"
     },
+    "gumtree:1806386977": {
+      "first": "2026-12-26",
+      "last": "2026-12-26",
+      "price": 1517,
+      "title": "Flat for short term let in Oxgangs Area | in Colinton, Edinburgh | Gumtree",
+      "url": "https://www.gumtree.com/p/property-to-rent/flat-for-short-term-let-in-oxgangs-area/1806386977"
+    },
     "lettingweb:005aq9": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 875,
       "title": "Property to rent in Annandale Gardens, Glenrothes, KY6 1JD - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/fife/glenrothes-west-and-kinglassie/ky6/005aq9"
@@ -2208,7 +2222,7 @@
     },
     "lettingweb:14hr8h": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 350,
       "title": "Property to rent in 3 Lawrence Street Dundee - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/dundee-city/west-end-dundee/dd1/14hr8h"
@@ -2269,7 +2283,7 @@
     },
     "lettingweb:2h8wj0": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 550,
       "title": "Property to rent in 42 Union Grove TFR - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/hazlehead-ashley-queens-cross/ab10/2h8wj0"
@@ -2283,14 +2297,14 @@
     },
     "lettingweb:2mvzr1": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 600,
       "title": "Property to rent in Hill Street, City Centre, Aberdeen, AB25 2XY - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/midstocket-rosemount/ab25/2mvzr1"
     },
     "lettingweb:2swr7z": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 895,
       "title": "Property to rent in Argyle Street, Paisley, PA1 2ET - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/renfrewshire/paisley-north-west/pa1/2swr7z"
@@ -2302,7 +2316,7 @@
     },
     "lettingweb:31u95v": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1450,
       "title": "Property to rent in Orchard Brae Avenue, Edinburgh, EH4 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/edinburgh/inverleith/eh4/31u95v"
@@ -2351,7 +2365,7 @@
     },
     "lettingweb:3bhrtf": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1250,
       "title": "Property to rent in Crookston Road, Musselburgh, Edinburgh, EH21 7TQ - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/east-lothian/musselburgh-east-and-carberry/eh21/3bhrtf"
@@ -2629,7 +2643,7 @@
     },
     "lettingweb:659lu8": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1055,
       "title": "Property to rent in Springhill, Dundee - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/dundee-city/maryfield/dd4/659lu8"
@@ -2706,7 +2720,7 @@
     },
     "lettingweb:7y1xdp": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 995,
       "title": "Property to rent in Bell Street, City Centre, Dundee, DD1 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/dundee-city/maryfield/dd1/7y1xdp"
@@ -2720,7 +2734,7 @@
     },
     "lettingweb:848k4z": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 799,
       "title": "Property to rent in Jesmond Grange, Bridge of Don, AB22 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/dyce-bucksburn-danestone/ab22/848k4z"
@@ -2802,7 +2816,7 @@
     },
     "lettingweb:8x8bqn": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 475,
       "title": "Property to rent in Franchi Drive, Stenhousemuir, FK5 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/falkirk/carse-kinnaird-and-tryst/fk5/8x8bqn"
@@ -3063,7 +3077,7 @@
     },
     "lettingweb:brr8qy": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1800,
       "title": "Property to rent in Meadow Place Road, Edinburgh, EH12 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/edinburgh/drum-brae-gyle/eh12/brr8qy"
@@ -3346,7 +3360,7 @@
     },
     "lettingweb:f3v2c3": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1350,
       "title": "Property to rent in Crookston Road, Musselburgh, Edinburgh, EH21 7TQ - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/east-lothian/musselburgh-east-and-carberry/eh21/f3v2c3"
@@ -3505,7 +3519,7 @@
     },
     "lettingweb:hs2vjj": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 975,
       "title": "Property to rent in Main Street, Bridgeton, Glasgow, G40 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/glasgow-city/calton/g40/hs2vjj"
@@ -3538,7 +3552,7 @@
     },
     "lettingweb:i06m6u": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 685,
       "title": "Property to rent in 24 Deer Park Grove, Aberdeen - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/hazlehead-queens-cross-countesswells/ab15/i06m6u"
@@ -3657,7 +3671,7 @@
     },
     "lettingweb:jffhmt": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "Property to rent in 136A Victoria Road - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/torry-ferryhill/ab11/jffhmt"
@@ -3678,7 +3692,7 @@
     },
     "lettingweb:jymu8u": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 550,
       "title": "Property to rent in Arklay Street, Dundee - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/dundee-city/coldside/dd3/jymu8u"
@@ -3969,6 +3983,13 @@
       "title": "Property to rent in Forfar Road, Stobswell, Dundee - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/dundee-city/maryfield/dd4/nqvk7h"
     },
+    "lettingweb:nsjmw7": {
+      "first": "2026-12-26",
+      "last": "2026-12-26",
+      "price": 950,
+      "title": "Property to rent in 46 Castle Street, Dundee (City Centre), DD1 3AQ - Lettingweb",
+      "url": "https://www.lettingweb.com/property-view/dundee-city/maryfield/dd1/nsjmw7"
+    },
     "lettingweb:ntyf8b": {
       "first": "2026-12-22",
       "last": "2026-12-22",
@@ -4018,7 +4039,7 @@
     },
     "lettingweb:or2xsm": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 650,
       "title": "Property to rent in 60 Simpson Square, Perth, PH1 5BW - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/perth-and-kinross/perth-city-north/ph1/or2xsm"
@@ -4046,7 +4067,7 @@
     },
     "lettingweb:p7hwrx": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1550,
       "title": "Property to rent in Merchiston Avenue, Edinburgh, EH10 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/edinburgh/meadows-morningside/eh10/p7hwrx"
@@ -4364,7 +4385,7 @@
     },
     "lettingweb:trr788": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1100,
       "title": "Property to rent in Maryfield, Leith, Edinburgh, EH7 5AR - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/edinburgh/leith-walk/eh7/trr788"
@@ -4446,7 +4467,7 @@
     },
     "lettingweb:uqa9ar": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 950,
       "title": "Property to rent in Fowler's Court, Prestonpans, EH32 9AT - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/east-lothian/preston-seton-gosford/eh32/uqa9ar"
@@ -4523,7 +4544,7 @@
     },
     "lettingweb:vpre1h": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 575,
       "title": "Property to rent in 88 Great Western Road, Aberdeen, AB10 6QF - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/aberdeen-city/hazlehead-ashley-queens-cross/ab10/vpre1h"
@@ -4722,7 +4743,7 @@
     },
     "lettingweb:yum79q": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 1425,
       "title": "Property to rent in Comely Bank Avenue, Comely Bank, Edinburgh, EH4 1ES - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/edinburgh/inverleith/eh4/yum79q"
@@ -4764,7 +4785,7 @@
     },
     "lettingweb:zep2bb": {
       "first": "2026-12-25",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 550,
       "title": "Property to rent in Perth, PH2 - Lettingweb",
       "url": "https://www.lettingweb.com/property-view/perth-and-kinross/perth-city-centre/ph2/zep2bb"
@@ -4834,7 +4855,7 @@
     },
     "onthemarket:10609384": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/10609384"
     },
     "onthemarket:11509896": {
@@ -4854,36 +4875,36 @@
     },
     "onthemarket:13070144": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/13070144"
     },
     "onthemarket:13186350": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/13186350"
     },
     "onthemarket:13241359": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/13241359"
     },
     "onthemarket:13241360": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 720,
       "title": "0490L Causewayside, Edinburgh, EH9 1PN 10 bed flat share to rent - \u00a3720 pcm (\u00a3166 pw)",
       "url": "https://www.onthemarket.com/details/13241360"
     },
     "onthemarket:13241383": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 700,
       "title": "0465L Leith Walk, Edinburgh, EH6 8SA 8 bed flat share to rent - \u00a3700 pcm (\u00a3162 pw)",
       "url": "https://www.onthemarket.com/details/13241383"
     },
     "onthemarket:13279509": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/13279509"
     },
     "onthemarket:13299403": {
@@ -4895,12 +4916,12 @@
     },
     "onthemarket:13329108": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/13329108"
     },
     "onthemarket:13336021": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/13336021"
     },
     "onthemarket:13402646": {
@@ -4927,7 +4948,7 @@
     },
     "onthemarket:14276731": {
       "first": "2026-12-08",
-      "last": "2026-12-24",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/14276731"
     },
     "onthemarket:14858296": {
@@ -4937,27 +4958,27 @@
     },
     "onthemarket:14867190": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/14867190"
     },
     "onthemarket:14964805": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/14964805"
     },
     "onthemarket:15619441": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/15619441"
     },
     "onthemarket:15747189": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/15747189"
     },
     "onthemarket:15945481": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/15945481"
     },
     "onthemarket:16179600": {
@@ -4967,29 +4988,29 @@
     },
     "onthemarket:16993076": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/16993076"
     },
     "onthemarket:17064693": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/17064693"
     },
     "onthemarket:17159448": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 780,
       "title": "West Adam Street, South Side... 1 bed apartment to rent - \u00a3780 pcm (\u00a3180 pw)",
       "url": "https://www.onthemarket.com/details/17159448"
     },
     "onthemarket:17313339": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/17313339"
     },
     "onthemarket:17320101": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/17320101"
     },
     "onthemarket:17474257": {
@@ -4999,7 +5020,7 @@
     },
     "onthemarket:17628516": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 775,
       "title": "Newington Road, Newington, Edinburgh... 1 bed in a house share to rent - \u00a3775 pcm (\u00a3179 pw)",
       "url": "https://www.onthemarket.com/details/17628516"
@@ -5011,19 +5032,19 @@
     },
     "onthemarket:17829150": {
       "first": "2026-12-15",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 725,
       "title": "0829L Buccleuch Street, Edinburgh... 5 bed flat share to rent - \u00a3725 pcm (\u00a3167 pw)",
       "url": "https://www.onthemarket.com/details/17829150"
     },
     "onthemarket:18012026": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/18012026"
     },
     "onthemarket:18211215": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/18211215"
     },
     "onthemarket:18525770": {
@@ -5035,14 +5056,14 @@
     },
     "onthemarket:18893501": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 650,
       "title": "341 Easter Road Room 1 1 bed in a flat share to rent - \u00a3650 pcm (\u00a3150 pw)",
       "url": "https://www.onthemarket.com/details/18893501"
     },
     "onthemarket:19342246": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/19342246"
     },
     "onthemarket:19351795": {
@@ -5052,7 +5073,7 @@
     },
     "onthemarket:19447884": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/19447884"
     },
     "onthemarket:19447885": {
@@ -5064,46 +5085,46 @@
     },
     "onthemarket:19447886": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": null,
       "title": "Carron Place, Edinburgh EH6 Garage to rent",
       "url": "https://www.onthemarket.com/details/19447886"
     },
     "onthemarket:19836379": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/19836379"
     },
     "onthemarket:19981728": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/19981728"
     },
     "onthemarket:19991388": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 150,
       "title": "McEwan Square, Edinburgh, Midlothian... Property to rent - \u00a3150 pcm (\u00a335 pw)",
       "url": "https://www.onthemarket.com/details/19991388"
     },
     "onthemarket:19998092": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/19998092"
     },
     "onthemarket:19998340": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/19998340"
     },
     "onthemarket:20103834": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20103834"
     },
     "onthemarket:20216538": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20216538"
     },
     "onthemarket:20314935": {
@@ -5113,7 +5134,7 @@
     },
     "onthemarket:20381397": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20381397"
     },
     "onthemarket:20543102": {
@@ -5128,17 +5149,17 @@
     },
     "onthemarket:20598666": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20598666"
     },
     "onthemarket:20614579": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20614579"
     },
     "onthemarket:20615192": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20615192"
     },
     "onthemarket:20635686": {
@@ -5148,29 +5169,29 @@
     },
     "onthemarket:20642659": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20642659"
     },
     "onthemarket:20687246": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20687246"
     },
     "onthemarket:20695271": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20695271"
     },
     "onthemarket:20719660": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 700,
       "title": "Great Junction Street, Edinburgh, EH6 1 bed in a flat share to rent - \u00a3700 pcm (\u00a3162 pw)",
       "url": "https://www.onthemarket.com/details/20719660"
     },
     "onthemarket:20726092": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20726092"
     },
     "onthemarket:20741684": {
@@ -5182,21 +5203,21 @@
     },
     "onthemarket:20747055": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 725,
       "title": "Academy St, Edinburgh, EH6 1 bed in a flat share to rent - \u00a3725 pcm (\u00a3167 pw)",
       "url": "https://www.onthemarket.com/details/20747055"
     },
     "onthemarket:20756729": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 200,
       "title": "Dalmeny Road, Edinburgh, EH6 4QY Maisonette to rent - \u00a3200 pcm (\u00a346 pw)",
       "url": "https://www.onthemarket.com/details/20756729"
     },
     "onthemarket:20761116": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20761116"
     },
     "onthemarket:20779731": {
@@ -5213,7 +5234,7 @@
     },
     "onthemarket:20793958": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20793958"
     },
     "onthemarket:20819276": {
@@ -5223,7 +5244,7 @@
     },
     "onthemarket:20819405": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20819405"
     },
     "onthemarket:20837409": {
@@ -5233,7 +5254,7 @@
     },
     "onthemarket:20838160": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20838160"
     },
     "onthemarket:20841814": {
@@ -5253,17 +5274,17 @@
     },
     "onthemarket:20856519": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20856519"
     },
     "onthemarket:20856522": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20856522"
     },
     "onthemarket:20856526": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20856526"
     },
     "onthemarket:20857215": {
@@ -5278,34 +5299,34 @@
     },
     "onthemarket:20857618": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20857618"
     },
     "onthemarket:20861463": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20861463"
     },
     "onthemarket:20870987": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20870987"
     },
     "onthemarket:20872712": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20872712"
     },
     "onthemarket:20873146": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 625,
       "title": "Bothwell St, Edinburgh, EH7 1 bed in a flat share to rent - \u00a3625 pcm (\u00a3144 pw)",
       "url": "https://www.onthemarket.com/details/20873146"
     },
     "onthemarket:20880378": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20880378"
     },
     "onthemarket:20889137": {
@@ -5315,7 +5336,7 @@
     },
     "onthemarket:20890772": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.onthemarket.com/details/20890772"
     },
     "onthemarket:20893780": {
@@ -5362,56 +5383,56 @@
     },
     "onthemarket:20963177": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 675,
       "title": "Corbiehall, Bo'ness, EH51 2 bed flat to rent - \u00a3675 pcm (\u00a3156 pw)",
       "url": "https://www.onthemarket.com/details/20963177"
     },
     "onthemarket:20979063": {
       "first": "2026-12-18",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 650,
       "title": "Morlich Court, Dalgety Bay, KY11 1 bed flat to rent - \u00a3650 pcm (\u00a3150 pw)",
       "url": "https://www.onthemarket.com/details/20979063"
     },
     "onthemarket:21004572": {
       "first": "2026-12-21",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 795,
       "title": "Covenanters Rise, Dunfermline, KY11 1 bed flat to rent - \u00a3795 pcm (\u00a3183 pw)",
       "url": "https://www.onthemarket.com/details/21004572"
     },
     "onthemarket:21016220": {
       "first": "2026-12-22",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 695,
       "title": "Perth Road, Cowdenbeath, KY4 1 bed flat to rent - \u00a3695 pcm (\u00a3160 pw)",
       "url": "https://www.onthemarket.com/details/21016220"
     },
     "onthemarket:21017804": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 800,
       "title": "Malcolm Court, Bathgate, EH48 1 bed flat to rent - \u00a3800 pcm (\u00a3185 pw)",
       "url": "https://www.onthemarket.com/details/21017804"
     },
     "onthemarket:21019502": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 170,
       "title": "Saughtonhall Avenue West, Edinburgh EH11 Garage to rent - \u00a3170 pcm (\u00a339 pw)",
       "url": "https://www.onthemarket.com/details/21019502"
     },
     "onthemarket:21023148": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 750,
       "title": "Wester Drylaw Avenue, Edinburgh, EH4 1 bed in a house share to rent - \u00a3750 pcm (\u00a3173 pw)",
       "url": "https://www.onthemarket.com/details/21023148"
     },
     "onthemarket:21026611": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 795,
       "title": "Station Road, Edinburgh EH29 1 bed flat to rent - \u00a3795 pcm (\u00a3183 pw)",
       "url": "https://www.onthemarket.com/details/21026611"
@@ -5423,12 +5444,12 @@
     },
     "rightmove:773356226522065": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/773356226522065"
     },
     "rightmove:792442834668288": {
       "first": "2026-12-22",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": null,
       "title": "Land to let in Land At Appleton Place, Eliburn, Livingston, West Lothian, EH54 6GQ",
       "url": "https://www.rightmove.co.uk/properties/792442834668288"
@@ -5449,27 +5470,27 @@
     },
     "rightmove:90173112": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/90173112"
     },
     "rightmove:90377157": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/90377157"
     },
     "rightmove:93112575": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/93112575"
     },
     "rightmove:93398079": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/93398079"
     },
     "rightmove:94553937": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/94553937"
     },
     "rightmove:94560336": {
@@ -5479,7 +5500,7 @@
     },
     "rightmove:94943544": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/94943544"
     },
     "rightmove:94976595": {
@@ -5494,24 +5515,24 @@
     },
     "rightmove:95077542": {
       "first": "2026-12-17",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 675,
       "title": "6 bedroom flat share for rent in 0821L East Mayfield, Edinburgh, EH9 1SE, EH9",
       "url": "https://www.rightmove.co.uk/properties/95077542"
     },
     "rightmove:95140485": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/95140485"
     },
     "rightmove:95301501": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/95301501"
     },
     "rightmove:95318115": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/95318115"
     },
     "rightmove:95331348": {
@@ -5526,19 +5547,19 @@
     },
     "rightmove:95339976": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 150,
       "title": "Property for rent in McEwan Square, Edinburgh, Midlothian, EH3",
       "url": "https://www.rightmove.co.uk/properties/95339976"
     },
     "rightmove:95497719": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/95497719"
     },
     "rightmove:95504604": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 699,
       "title": "9 bedroom flat share for rent in 90P Mentone Gardens, Edinburgh, EH9 2DJ, EH9",
       "url": "https://www.rightmove.co.uk/properties/95504604"
@@ -5609,22 +5630,22 @@
     },
     "rightmove:96081480": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96081480"
     },
     "rightmove:96081528": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96081528"
     },
     "rightmove:96081564": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96081564"
     },
     "rightmove:96093591": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96093591"
     },
     "rightmove:96101592": {
@@ -5634,27 +5655,27 @@
     },
     "rightmove:96109638": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96109638"
     },
     "rightmove:96126639": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96126639"
     },
     "rightmove:96159609": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96159609"
     },
     "rightmove:96206220": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96206220"
     },
     "rightmove:96248691": {
       "first": "2026-12-08",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "url": "https://www.rightmove.co.uk/properties/96248691"
     },
     "rightmove:96303627": {
@@ -5666,7 +5687,7 @@
     },
     "rightmove:96307422": {
       "first": "2026-12-09",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 650,
       "title": "1 bedroom flat share for rent in 341 Easter Road Room 1, EH6",
       "url": "https://www.rightmove.co.uk/properties/96307422"
@@ -5680,7 +5701,7 @@
     },
     "rightmove:96370056": {
       "first": "2026-12-12",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 720,
       "title": "10 bedroom flat share for rent in 0490L Causewayside, Edinburgh, EH9 1PN, EH9",
       "url": "https://www.rightmove.co.uk/properties/96370056"
@@ -5694,14 +5715,14 @@
     },
     "rightmove:96452178": {
       "first": "2026-12-15",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 725,
       "title": "5 bedroom flat share for rent in 0829L Buccleuch Street, Edinburgh, EH8 9NQ, EH8",
       "url": "https://www.rightmove.co.uk/properties/96452178"
     },
     "rightmove:96526383": {
       "first": "2026-12-16",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 775,
       "title": "1 bedroom house share for rent in Newington Road, Newington, Edinburgh, EH9",
       "url": "https://www.rightmove.co.uk/properties/96526383"
@@ -5715,31 +5736,38 @@
     },
     "rightmove:96558048": {
       "first": "2026-12-17",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 754,
       "title": "1 bedroom private hall for rent in West Park Place, EH11",
       "url": "https://www.rightmove.co.uk/properties/96558048"
     },
     "rightmove:96561603": {
       "first": "2026-12-18",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 775,
       "title": "1 bedroom private hall for rent in West Granton Road, EH4",
       "url": "https://www.rightmove.co.uk/properties/96561603"
     },
     "rightmove:96681756": {
       "first": "2026-12-23",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 200,
       "title": "Maisonette for rent in Dalmeny Road, Edinburgh, EH6 4QY, EH6",
       "url": "https://www.rightmove.co.uk/properties/96681756"
     },
     "rightmove:96713463": {
       "first": "2026-12-24",
-      "last": "2026-12-25",
+      "last": "2026-12-26",
       "price": 795,
       "title": "1 bedroom flat for rent in Station Road, Kirkliston, Edinburgh, EH29",
       "url": "https://www.rightmove.co.uk/properties/96713463"
+    },
+    "rightmove:96741840": {
+      "first": "2026-12-26",
+      "last": "2026-12-26",
+      "price": 630,
+      "title": "4 bedroom flat for rent in Edinburgh, Edinburgh, EH8",
+      "url": "https://www.rightmove.co.uk/properties/96741840"
     }
   },
   "setup_announced": "2026-12-08"
